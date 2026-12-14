@@ -2,7 +2,7 @@
 
 A deep learning-based medical imaging project designed to classify brain MRI scans into tumor categories using Transfer Learning architectures (*EfficientNet* and *VGG16*).
 
-*Developed by:* Sonali Kale
+*Developed by:* Sonali Kale 
 
 ---
 
